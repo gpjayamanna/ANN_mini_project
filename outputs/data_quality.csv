@@ -1,0 +1,14 @@
+,dtype,missing_count,missing_percent
+age,int64,0,0.0
+sex,int64,0,0.0
+cp,int64,0,0.0
+trestbps,int64,0,0.0
+chol,int64,0,0.0
+fbs,int64,0,0.0
+restecg,int64,0,0.0
+thalach,int64,0,0.0
+exang,int64,0,0.0
+oldpeak,float64,0,0.0
+slope,int64,0,0.0
+ca,float64,4,1.32
+thal,float64,2,0.66
